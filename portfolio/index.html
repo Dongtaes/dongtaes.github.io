@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio | Arda Atalay</title>
+  <meta name="description" content="Experience, projects and skills of Arda Atalay: LLM agents and evaluation, machine learning, GPU computing and full-stack development.">
+  <meta property="og:title" content="Arda Atalay: Portfolio">
+  <meta property="og:description" content="LLM agents and evaluation, machine learning, GPU computing and full-stack development.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dongtaes.github.io/portfolio/">
+  <meta property="og:image" content="https://dongtaes.github.io/assets/arda.jpg">
+  <link rel="canonical" href="https://dongtaes.github.io/portfolio/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <main class="page">
+    <a href="/">← Home</a>
+
+    <div class="intro">
+      <div>
+        <h1>Arda Atalay</h1>
+        <p>I study Computer Science at TU Darmstadt and work part-time at SAP, where I build test and evaluation tooling for LLM agents. My bachelor's thesis at Fraunhofer IGD is about training face recognition models on synthetic images.</p>
+      </div>
+      <img class="photo" src="/assets/arda.jpg" alt="Portrait of Arda Atalay" width="136" height="136">
+    </div>
+    <ul class="links">
+      <li><a href="/cv_arda_atalay.pdf">CV (PDF)</a></li>
+      <li><a href="https://github.com/Dongtaes">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/arda-ana/">LinkedIn</a></li>
+      <li><a href="mailto:ardanazimatalay@gmail.com">Email</a></li>
+    </ul>
+
+    <section>
+      <h2>Experience</h2>
+
+      <article class="entry">
+        <header><h3>Fraunhofer IGD</h3><p>Jul 2026 – Present</p></header>
+        <p>B.Sc. Thesis Student, Darmstadt</p>
+        <ul>
+          <li>Training generative models on a multi-GPU cluster to create synthetic low-resolution face images</li>
+          <li>Using that data to train and benchmark face recognition models in PyTorch</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <header><h3>SAP</h3><p>Apr 2026 – Present</p></header>
+        <p>Software Engineer Intern (part-time), Walldorf</p>
+        <ul>
+          <li>Built SAP Analytics Cloud's agentic test harness for an internal OLAP API: 50+ scenarios, 6 teams</li>
+          <li>Designed the eval pipeline in Jenkins: deterministic asserts, output validation, LLM-as-judge and golden sets</li>
+          <li>Refactored bloated Claude Skills, cutting token spend by 90%; the workflow was adopted team-wide</li>
+          <li>Built a Claude Skill that coordinates a main agent and coding subagents, halving costs and improving code quality</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <header><h3>German Research Center for Artificial Intelligence (DFKI)</h3><p>Mar 2026 – Jun 2026</p></header>
+        <p>Student Research Assistant, Systems AI for Decision Support, Darmstadt</p>
+        <ul>
+          <li>Prototyped an LLM assistant for industrial energy management in the federally funded etaGPT project</li>
+          <li>Connected the LLM to live plant data via MCP and LangChain, raising accuracy 4x over an ungrounded baseline</li>
+          <li>Designed a cost-aware router (query cache and local Ollama classifier), cutting inference cost by 80%</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <header><h3>PROSTEP AG</h3><p>Feb 2025 – Feb 2026</p></header>
+        <p>Software Engineer Intern (part-time), Darmstadt</p>
+        <ul>
+          <li>Rebuilt a legacy licensing system with Django, React and PostgreSQL, cutting license creation from 20 to 2 minutes</li>
+          <li>Automated license verification via SAP APIs and PostgreSQL, cutting processing time by 80%</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <header><h3>Technical University of Darmstadt</h3><p>Sep 2023 – Feb 2025</p></header>
+        <p>Teaching Assistant and Mentor, Darmstadt</p>
+        <ul>
+          <li>Taught Algorithms &amp; Data Structures, Computer Organization and Digital Design to 200+ students</li>
+        </ul>
+      </article>
+    </section>
+
+    <section>
+      <h2>Projects and leadership</h2>
+
+      <article class="entry">
+        <header><h3>Research Spark</h3><p>2nd place, Anthropic x TUM.ai Hackathon</p></header>
+        <p>n8n, Claude, GraphQL, React</p>
+        <ul>
+          <li>Built a web app with a team of 4 for discovering emerging innovations and startup opportunities</li>
+          <li>Developed the multi-agent n8n backend with Claude, the Max Planck Logic Mill API and GraphQL, plus a React front end</li>
+        </ul>
+        <ul class="links">
+          <li><a href="https://github.com/mithuGit/research-spark-anthropic-hack">Research Spark code</a></li>
+          <li><a href="https://www.youtube.com/watch?v=sDHcugRuwYk">Demo video</a></li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <header><h3>Developer Student Club Darmstadt</h3><p>Apr 2023 – Present</p></header>
+        <p>Founder and Lead</p>
+        <ul>
+          <li>Grew the club (formerly Google DSC) from 0 to 300+ members through tech events, challenges and talks</li>
+          <li>Secured 20,000+ EUR through the UNITE! Seed Fund and a co-organized hackathon</li>
+          <li>Started a European club alliance with the KTH AI Society in Stockholm</li>
+        </ul>
+        <ul class="links">
+          <li><a href="https://www.linkedin.com/company/dsc-tu-darmstadt/">Club on LinkedIn</a></li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <header><h3>FANS</h3></header>
+        <p>Python, CUDA, OpenMP, NumPy, GitHub Actions</p>
+        <ul>
+          <li>Built a library for nuclear spectra fluctuation analysis, adopted by a physics research group</li>
+          <li>Rewrote the hot path with NumPy vectorization, OpenMP threading and CUDA kernels for a 10x+ speedup</li>
+          <li>Set up CI/CD that tests and packages the library on every push</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <header><h3>TrackUrTime</h3></header>
+        <p>Flutter, Dart, SQLite, Supabase, Riverpod</p>
+        <ul>
+          <li>Built a Linux and Android time tracker with nested tasks, Pomodoro timers, idle detection and weekly reports</li>
+          <li>Kept the core in pure Dart behind per-OS adapters, so storage, timers and aggregation moved to Android unchanged</li>
+        </ul>
+        <ul class="links">
+          <li><a href="https://github.com/Dongtaes/trackurtime">TrackUrTime code</a></li>
+        </ul>
+      </article>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+
+      <article class="entry">
+        <header><h3>Technical University of Darmstadt</h3><p>Apr 2027 – Sep 2028 (expected)</p></header>
+        <p>M.Sc. Computer Science, M.Sc. Artificial Intelligence and Machine Learning</p>
+      </article>
+
+      <article class="entry">
+        <header><h3>Technical University of Darmstadt</h3><p>Sep 2022 – Mar 2027 (expected)</p></header>
+        <p>B.Sc. Computer Science, grade 1.82 (German scale)</p>
+      </article>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <dl class="skills">
+        <dt>Proficient</dt><dd>Python, Java, SQL</dd>
+        <dt>Familiar</dt><dd>C/C++, Rust, TypeScript/JavaScript, Dart</dd>
+        <dt>Agents and LLMs</dt><dd>MCP, LangChain, OpenAI/Anthropic/Gemini APIs, Ollama, LLM-as-judge evaluation</dd>
+        <dt>ML and GPU</dt><dd>PyTorch, CUDA, OpenMP, NumPy, GANs, diffusion models</dd>
+        <dt>Backend and tooling</dt><dd>REST APIs, Django, PostgreSQL, Docker, Git, CI/CD, Databricks, React, Flutter</dd>
+        <dt>Languages</dt><dd>English, German and Turkish (fluent), Japanese (beginner)</dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>Email is best: <a href="mailto:ardanazimatalay@gmail.com">ardanazimatalay@gmail.com</a></p>
+    </section>
+  </main>
+</body>
+</html>
